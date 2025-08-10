@@ -1,0 +1,9 @@
+---
+- name: install package
+  ansible.builtin.package:
+    name: "{{ package_name }}"
+    state: present
+- name: create a user
+  ansible.builtin.user:
+    name: "{{ username }}"
+
